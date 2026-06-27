@@ -10,7 +10,7 @@
 ## Tech Stack:
 <!-- Skill icons provided by skill-icons. Full icon list and names:
      https://github.com/tandpfun/skill-icons?tab=readme-ov-file#icons-list -->
-[![My Skills](https://skillicons.dev/icons?i=git,github,html,css,javascript,python,flask,typescript,react,tailwind,supabase,mysql,sqlite,dotnet,npm,nodejs,postman,figma,&theme=light)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=git,github,html,css,javascript,python,flask,typescript,react,angular,tailwind,supabase,mysql,sqlite,dotnet,npm,nodejs,postman,figma,&theme=light)](https://skillicons.dev)
 
 
 ## Stats:
